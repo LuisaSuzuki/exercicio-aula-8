@@ -1,0 +1,6 @@
+---
+title: "Exercício 8"
+format: html
+---
+
+hist(rnorm(1000))
